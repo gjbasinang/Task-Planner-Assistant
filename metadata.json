@@ -1,0 +1,5 @@
+{
+  "name": "AI Task Planner Assistant",
+  "description": "An intelligent task planner based on the Eisenhower Matrix that integrates with your schedule. Features AI-powered prioritization, subtask management, and smart daily scheduling assistance.",
+  "requestFramePermissions": []
+}
